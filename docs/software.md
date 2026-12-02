@@ -160,6 +160,8 @@ Video site downloaders
 
  * [4K Download](https://www.4kdownload.com) (Windows, Linux, OSX, free to use, but does have paid features) - A GUI based tool for downloading YouTube videos and playlists. This is much easier than Youtube-dl, if want to just download YouTube videos and playlists. Can also create a m3u playlist file if needed.
 
+ * [Instagram Video Downloader](https://neocortexai.in/instagram-video-downloader) (Firefox and Chrome based browsers) - A browser add-on for archiving Instagram Reels, Stories, and videos locally as HD MP4s ([Chrome](https://chromewebstore.google.com/detail/instagram-video-downloade/pnaomibdejnmpggggnifohemnljdhecf), [Firefox](https://addons.mozilla.org/addon/instagram-video-downloader-ree/)).
+
 Automated downloading tools
 
  * [Sick Beard](http://sickbeard.com) (Windows, Linux, free) - A open source PVR software package that runs in the background and is controlled through a browser window, downloading new TV episodes as they're released automatically. ***Development of Sick Beard has ceased in 2013***
